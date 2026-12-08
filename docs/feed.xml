@@ -5,8 +5,17 @@
     <link>https://sipvoice-apps.github.io/daily-torah-feed/</link>
     <description>Kitzur Shulchan Aruch (one siman a day) and CCHF Daily Companion.</description>
     <atom:link href="https://sipvoice-apps.github.io/daily-torah-feed/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 00:08:56 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:33:35 -0500</lastBuildDate>
     <ttl>480</ttl>
+    <item>
+      <title>קיצור שולחן ערוך – סימן מג – הלכות ברכות לדברים שאוכלים ושותים בתוך הסעודה</title>
+      <link>https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%9E%D7%92</link>
+      <guid isPermaLink="false">kitzur-2026-12-08</guid>
+      <category>Kitzur Shulchan Aruch</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
+      <description>סימן מג (43 of 221)</description>
+      <content:encoded>&lt;p&gt;&lt;a href="https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%9E%D7%92"&gt;קיצור שולחן ערוך – סימן מג – הלכות ברכות לדברים שאוכלים ושותים בתוך הסעודה&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>Daily Companion: Ambiguous Statements</title>
       <link>https://cchf.global/ambiguous-statements/</link>
