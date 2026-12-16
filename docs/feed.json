@@ -6,6 +6,18 @@
   "feed_url": "https://sipvoice-apps.github.io/daily-torah-feed/feed.json",
   "items": [
     {
+      "id": "kitzur-2026-12-15",
+      "url": "https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%A0",
+      "title": "קיצור שולחן ערוך – סימן נ – כללים בברכה ראשונה מברכות הנהנין",
+      "summary": "סימן נ (50 of 221)",
+      "content_html": "<p><a href=\"https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%A0\">קיצור שולחן ערוך – סימן נ – כללים בברכה ראשונה מברכות הנהנין</a></p>",
+      "date_published": "2026-12-15T00:00:00-05:00",
+      "tags": [
+        "Kitzur Shulchan Aruch"
+      ],
+      "language": "he"
+    },
+    {
       "id": "cchf-9466",
       "url": "https://cchf.global/inside-information/",
       "title": "Daily Companion: Inside Information",
