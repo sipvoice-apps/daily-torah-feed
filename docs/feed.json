@@ -6,6 +6,18 @@
   "feed_url": "https://sipvoice-apps.github.io/daily-torah-feed/feed.json",
   "items": [
     {
+      "id": "kitzur-2026-12-19",
+      "url": "https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%A0%D7%93",
+      "title": "קיצור שולחן ערוך – סימן נד",
+      "summary": "סימן נד (54 of 221)",
+      "content_html": "<p><a href=\"https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%A0%D7%93\">קיצור שולחן ערוך – סימן נד</a></p>",
+      "date_published": "2026-12-19T00:00:00-05:00",
+      "tags": [
+        "Kitzur Shulchan Aruch"
+      ],
+      "language": "he"
+    },
+    {
       "id": "cchf-9568",
       "url": "https://cchf.global/a-man-of-trust/",
       "title": "Daily Companion: A Man of Trust",
